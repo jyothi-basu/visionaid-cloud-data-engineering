@@ -1,0 +1,18 @@
+[
+  {
+    "city": "Chennai",
+    "temp_c": 27.1
+  },
+  {
+    "city": "Mumbai",
+    "temp_c": 24.9
+  },
+  {
+    "city": "Delhi",
+    "temp_c": 11.6
+  },
+  {
+    "city": "Kolkata",
+    "temp_c": 23.6
+  }
+]

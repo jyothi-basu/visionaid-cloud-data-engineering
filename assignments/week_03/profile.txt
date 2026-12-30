@@ -1,0 +1,24 @@
+Rows and columns: (1020, 3)
+
+Data types:
+order_id    int64
+city          str
+amount        str
+dtype: object
+
+Missing:
+order_id     0
+city         0
+amount      10
+dtype: int64
+
+Duplicates: 20
+
+Cities:
+city
+Delhi        259
+Kolkata      251
+Chennai      251
+Mumbai       238
+ chennai      21
+Name: count, dtype: int64
